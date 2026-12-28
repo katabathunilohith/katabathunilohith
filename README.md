@@ -1,16 +1,16 @@
 <div align="center">
 
-  <a href="https://portfolio-phi-orcin-70.vercel.app">
+  <a href="https://lohithkatabathuni-portfolio.vercel.app">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=E5484D&center=true&vCenter=true&width=560&lines=Hi%2C+I'm+Lohith+Katabathuni;Software+Engineering+%7C+Applied+AI;MRI+image+quality+research;Open-source+contributor" alt="Hi, I'm Lohith Katabathuni. Software Engineering and Applied AI." />
   </a>
 
   <p><b>Computer science student at SRM University-AP. I build software, then test whether it really works.</b></p>
 
   <p>
-    <a href="https://portfolio-phi-orcin-70.vercel.app"><img src="https://img.shields.io/badge/Portfolio-C3202E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-    <a href="https://portfolio-phi-orcin-70.vercel.app/assets/Lohith_Katabathuni_Resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-1F2937?style=for-the-badge" alt="Résumé" /></a>
+    <a href="https://lohithkatabathuni-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-C3202E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://lohithkatabathuni-portfolio.vercel.app/assets/Lohith_Katabathuni_Resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-1F2937?style=for-the-badge" alt="Résumé" /></a>
     <a href="https://linkedin.com/in/lohith-katabathuni-01ab2238b/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn" /></a>
-    <a href="https://portfolio-phi-orcin-70.vercel.app/#contact"><img src="https://img.shields.io/badge/Contact_me-D14836?style=for-the-badge" alt="Contact me" /></a>
+    <a href="https://lohithkatabathuni-portfolio.vercel.app/#contact"><img src="https://img.shields.io/badge/Contact_me-D14836?style=for-the-badge" alt="Contact me" /></a>
   </p>
 
 </div>
